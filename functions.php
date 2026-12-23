@@ -107,3 +107,19 @@ function xophz_hog_filter_boot_data( $boot ) {
 	return $boot;
 }
 add_filter( 'magic_hat_app_boot_data', 'xophz_hog_filter_boot_data' );
+
+/**
+ * Default Hall of the Gods child theme to App Mode unless explicitly overridden in Customizer.
+ *
+ * @param mixed $value Current mh_site_mode value.
+ * @return string
+ */
+function xophz_hog_default_app_mode( $value ) {
+	$mods = get_theme_mods();
+	if ( ! is_array( $mods ) || ! array_key_exists( 'mh_site_mode', $mods ) ) {
+		return 'app';
+	}
+
+	return (string) $value;
+}
+add_filter( 'theme_mod_mh_site_mode', 'xophz_hog_default_app_mode' );
