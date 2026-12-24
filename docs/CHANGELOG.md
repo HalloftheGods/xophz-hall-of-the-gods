@@ -2,6 +2,11 @@
 
 All notable changes to the `xophz-hall-of-the-gods` child theme are documented here.
 
+## [2026-12-24]
+
+### Added
+- Pacts (#8110): the Sprints page is now Pacts at `/pacts`. Write terms from a Handshake or Client project kit, invite people to seats, press and hold to seal, then hand in work, settle disputes, propose changes, close, or leave with a reason. "Needs you" lists what waits on you, and "Check the record" checks the history. Older Sprints keep working, and their lead can write them up. Needs an XP plugin with Pacts (26.12.24-459 or later).
+
 ## [2026-12-23]
 
 ### Added
