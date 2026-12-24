@@ -14,6 +14,7 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 - The Forge, the Pacts list, the Pact form and an open Pact are each a set of the Hall's own panels, with its menu rows, cards and buttons, instead of one big panel. (#8130, #8131)
 
 ### Fixed
+- The cookie notice is readable in the Hall: it uses the panel colours instead of grey on grey. (#8140)
 - Parties, Realms and Members show their panels on phones and narrow windows, where the pages were blank under the navigation. (#8135)
 - Visitors can see the button to forge a party, and `/parties/forge/` asks them to sign in instead of sending them back to the party list. (#8135)
 - Titles and paragraphs on the Pacts pages are readable: they no longer take the parent theme's dark text colour. The Executive view's green button and menu arrow have enough contrast too. (#8132)
