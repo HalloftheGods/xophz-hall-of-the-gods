@@ -123,3 +123,34 @@ function xophz_hog_default_app_mode( $value ) {
 	return (string) $value;
 }
 add_filter( 'theme_mod_mh_site_mode', 'xophz_hog_default_app_mode' );
+
+/**
+ * Keep the site's Customizer settings when this theme replaces Magic Hat. WordPress stores them per
+ * theme, so they would otherwise start empty. Settings this theme already has are left alone, and
+ * WordPress moves menus and widgets itself.
+ *
+ * @param string   $old_name  Name of the previous theme.
+ * @param WP_Theme $old_theme The previous theme.
+ */
+function xophz_hog_carry_settings( $old_name, $old_theme ) {
+	$is_from_parent = $old_theme instanceof WP_Theme && get_template() === $old_theme->get_stylesheet();
+	if ( ! $is_from_parent ) {
+		return;
+	}
+
+	$parent_mods  = (array) get_option( 'theme_mods_' . get_template(), array() );
+	$own_mods     = (array) get_option( 'theme_mods_' . get_stylesheet(), array() );
+	$moved_by_wp  = array( 'nav_menu_locations', 'sidebars_widgets', 'wp_classic_sidebars', 'custom_css_post_id' );
+	$mods_to_copy = array_diff_key( $parent_mods, $own_mods, array_flip( $moved_by_wp ) );
+	foreach ( $mods_to_copy as $name => $value ) {
+		if ( is_string( $name ) ) {
+			set_theme_mod( $name, $value );
+		}
+	}
+
+	$parent_css = wp_get_custom_css( get_template() );
+	if ( '' !== $parent_css && '' === wp_get_custom_css( get_stylesheet() ) ) {
+		wp_update_custom_css_post( $parent_css, array( 'stylesheet' => get_stylesheet() ) );
+	}
+}
+add_action( 'after_switch_theme', 'xophz_hog_carry_settings', 10, 2 );
