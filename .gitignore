@@ -2,3 +2,5 @@
 Thumbs.db
 *.log
 node_modules/
+# Chemical X local telemetry & audit history
+.chemx/
