@@ -7,6 +7,13 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 ### Added
 - Pacts (#8110): the Sprints page is now Pacts at `/pacts`. Write terms from a Handshake or Client project kit, invite people to seats, press and hold to seal, then hand in work, settle disputes, propose changes, close, or leave with a reason. "Needs you" lists what waits on you, and "Check the record" checks the history. Older Sprints keep working, and their lead can write them up. Needs an XP plugin with Pacts (26.12.24-459 or later).
 
+### Changed
+- The Forge explains itself: the first screen says what a party is, why to use one and when to make a Pact instead, and every step says why it asks and what the answer changes. Steps are listed by name. (#8128)
+- The Forge and the Pacts pages sit in the same metal panel as the rest of the Hall. (#8128, #8129)
+
+### Fixed
+- The meetings step no longer promises reminders, which the Hall does not send. (#8128)
+
 ## [2026-12-23]
 
 ### Added
