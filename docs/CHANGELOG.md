@@ -9,9 +9,10 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 
 ### Changed
 - The Forge explains itself: the first screen says what a party is, why to use one and when to make a Pact instead, and every step says why it asks and what the answer changes. Steps are listed by name. (#8128)
-- The Forge and the Pacts pages sit in the same metal panel as the rest of the Hall. (#8128, #8129)
+- The Forge, the Pacts list, the Pact form and an open Pact are each a set of the Hall's own panels, with its menu rows, cards and buttons, instead of one big panel. (#8130, #8131)
 
 ### Fixed
+- A Pact opens on its terms when your seal is waiting, even if money is waiting too. (#8131)
 - The meetings step no longer promises reminders, which the Hall does not send. (#8128)
 
 ## [2026-12-23]
