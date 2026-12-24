@@ -5,8 +5,18 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 ## [2026-12-23]
 
 ### Added
+- Sprints (#8103): Submit, Accept and Send back on Quests, Confirm on ledger entries, an unconfirmed total, and Quest sizes instead of XP and AP numbers. Needs an XP plugin with Quest reviews and ledger confirmations.
+- Party page (#8103): opens the party's Sprint, and keeps the invite code, check-ins and matches to members and managers.
 - Activating this theme over Magic Hat copies the site's Customizer settings and custom CSS (`xophz_hog_carry_settings`), without replacing any this theme already has. Test: `tests/carry-settings.test.mjs`. (#8117)
 - Animated login panel in the app bundle: motion at rest, on opening, while signing in, on success and on failure. (#8115)
+
+### Changed
+- The "Accept Scope & Sign SOW" button is gone. An old sign-off is shown as one whose terms were not recorded. (#8103)
+- Sprint cards work from the keyboard, refused actions show the server's reason, and XP labels promise only what is paid. (#8103)
+
+### Fixed
+- Scheduling an event, answering an RSVP or logging a match from the party page sent the wrong values. (#8103)
+- Signing out left the old REST nonce in place, so requests and signing back in failed until a reload. Private groups and Sprints now load on sign-in and are cleared on sign-out. (#8103)
 
 ## [2026-12-22]
 
