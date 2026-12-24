@@ -15,6 +15,7 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 - Sprint cards work from the keyboard, refused actions show the server's reason, and XP labels promise only what is paid. (#8103)
 
 ### Fixed
+- A party page gets fresh data each time it opens, so a new group shows its Sprint straight away. A failed refresh no longer empties the list. (#8104)
 - Scheduling an event, answering an RSVP or logging a match from the party page sent the wrong values. (#8103)
 - Signing out left the old REST nonce in place, so requests and signing back in failed until a reload. Private groups and Sprints now load on sign-in and are cleared on sign-out. (#8103)
 
