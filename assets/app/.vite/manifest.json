@@ -20,12 +20,12 @@
     "src": "../../packages/sun/src/assets/sun_surface.png"
   },
   "index.html": {
-    "file": "assets/index-DBuX6C3F.js",
+    "file": "assets/index-BLGgiWhb.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-D0p0RKAV.css"
+      "assets/index-CEHkhqrc.css"
     ],
     "assets": [
       "assets/sun_surface-WDupGwzr.png",
@@ -35,6 +35,21 @@
       "assets/solarflare-D_m4non6.png",
       "assets/omega-asv8AuR_.png",
       "assets/circuit-metal-C-fwlVcp.jpg",
+      "assets/2141-ed_x06ff.webp",
+      "assets/build-a-blox-DlP5xlAC.webp",
+      "assets/chemical-x-BbtjyGoC.webp",
+      "assets/consulting-DS4OhxYG.webp",
+      "assets/do-it-for-the-xp-CNhw5cHh.webp",
+      "assets/kitchensynk-DPj6vqgV.webp",
+      "assets/microverse-C9HWxkFQ.webp",
+      "assets/nook-phone-C86r4jFb.webp",
+      "assets/undead-of-night-DhwJH6tZ.webp",
+      "assets/webwork-JqFsD2DR.webp",
+      "assets/xp-battle-BoNCz3RB.webp",
+      "assets/xp-hometown-B9b6Ie4L.webp",
+      "assets/xp-temple-map-CkJ21-td.webp",
+      "assets/xp-victory-nhaMu7xn.webp",
+      "assets/youmeos-CuF7Bhgl.webp",
       "assets/hall-of-the-gods-PeyJq6NX.webp",
       "assets/space-stars-BUBEMSqB.jpg"
     ]
@@ -54,5 +69,65 @@
   "src/assets/space-stars.jpg": {
     "file": "assets/space-stars-BUBEMSqB.jpg",
     "src": "src/assets/space-stars.jpg"
+  },
+  "src/assets/works/2141.webp": {
+    "file": "assets/2141-ed_x06ff.webp",
+    "src": "src/assets/works/2141.webp"
+  },
+  "src/assets/works/build-a-blox.webp": {
+    "file": "assets/build-a-blox-DlP5xlAC.webp",
+    "src": "src/assets/works/build-a-blox.webp"
+  },
+  "src/assets/works/chemical-x.webp": {
+    "file": "assets/chemical-x-BbtjyGoC.webp",
+    "src": "src/assets/works/chemical-x.webp"
+  },
+  "src/assets/works/consulting.webp": {
+    "file": "assets/consulting-DS4OhxYG.webp",
+    "src": "src/assets/works/consulting.webp"
+  },
+  "src/assets/works/do-it-for-the-xp.webp": {
+    "file": "assets/do-it-for-the-xp-CNhw5cHh.webp",
+    "src": "src/assets/works/do-it-for-the-xp.webp"
+  },
+  "src/assets/works/kitchensynk.webp": {
+    "file": "assets/kitchensynk-DPj6vqgV.webp",
+    "src": "src/assets/works/kitchensynk.webp"
+  },
+  "src/assets/works/microverse.webp": {
+    "file": "assets/microverse-C9HWxkFQ.webp",
+    "src": "src/assets/works/microverse.webp"
+  },
+  "src/assets/works/nook-phone.webp": {
+    "file": "assets/nook-phone-C86r4jFb.webp",
+    "src": "src/assets/works/nook-phone.webp"
+  },
+  "src/assets/works/undead-of-night.webp": {
+    "file": "assets/undead-of-night-DhwJH6tZ.webp",
+    "src": "src/assets/works/undead-of-night.webp"
+  },
+  "src/assets/works/webwork.webp": {
+    "file": "assets/webwork-JqFsD2DR.webp",
+    "src": "src/assets/works/webwork.webp"
+  },
+  "src/assets/works/xp-battle.webp": {
+    "file": "assets/xp-battle-BoNCz3RB.webp",
+    "src": "src/assets/works/xp-battle.webp"
+  },
+  "src/assets/works/xp-hometown.webp": {
+    "file": "assets/xp-hometown-B9b6Ie4L.webp",
+    "src": "src/assets/works/xp-hometown.webp"
+  },
+  "src/assets/works/xp-temple-map.webp": {
+    "file": "assets/xp-temple-map-CkJ21-td.webp",
+    "src": "src/assets/works/xp-temple-map.webp"
+  },
+  "src/assets/works/xp-victory.webp": {
+    "file": "assets/xp-victory-nhaMu7xn.webp",
+    "src": "src/assets/works/xp-victory.webp"
+  },
+  "src/assets/works/youmeos.webp": {
+    "file": "assets/youmeos-CuF7Bhgl.webp",
+    "src": "src/assets/works/youmeos.webp"
   }
 }
