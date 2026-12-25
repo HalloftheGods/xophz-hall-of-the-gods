@@ -9,6 +9,7 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 - Pixel-art icons beside the notes on every Forge step and the "How it works" steps on Pacts. (#8133)
 
 ### Changed
+- Works is a deck of joined Hall panels like Pacts: a menu of the seven works, the picked one with its pixel icon, and the globe, whose points are now the works. Picking one anywhere updates the rest, and each has its own address (`/works?work=kitchensynk`). The page fits phones, where its cards used to run off the side. The made-up city nodes are gone. (#8146)
 - Pact and invite links open straight on the Pact: the first-visit welcome window no longer covers them. Other pages still greet a first visit. (#8139)
 - The Forge explains itself: the first screen says what a party is, why to use one and when to make a Pact instead, and every step says why it asks and what the answer changes. Steps are listed by name. (#8128)
 - The Forge, the Pacts list, the Pact form and an open Pact are each a set of the Hall's own panels, with its menu rows, cards and buttons, instead of one big panel. (#8130, #8131)
