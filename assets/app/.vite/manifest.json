@@ -20,12 +20,15 @@
     "src": "../../packages/sun/src/assets/sun_surface.png"
   },
   "index.html": {
-    "file": "assets/index-ttpaKS1U.js",
+    "file": "assets/index-CGlQrQw3.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
+    "dynamicImports": [
+      "src/components/forum-game/HallForumGame.vue"
+    ],
     "css": [
-      "assets/index-CEHkhqrc.css"
+      "assets/index-Dt6LpP7i.css"
     ],
     "assets": [
       "assets/sun_surface-WDupGwzr.png",
@@ -129,5 +132,17 @@
   "src/assets/works/youmeos.webp": {
     "file": "assets/youmeos-CuF7Bhgl.webp",
     "src": "src/assets/works/youmeos.webp"
+  },
+  "src/components/forum-game/HallForumGame.vue": {
+    "file": "assets/HallForumGame-DVSZUvWI.js",
+    "name": "HallForumGame",
+    "src": "src/components/forum-game/HallForumGame.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/HallForumGame-BQoa5rvi.css"
+    ]
   }
 }

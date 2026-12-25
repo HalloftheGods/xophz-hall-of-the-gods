@@ -2,6 +2,14 @@
 
 All notable changes to the `xophz-hall-of-the-gods` child theme are documented here.
 
+## [2026-12-25]
+
+### Added
+- The forums have two tabs, List and Game. Game is a pixel star map: categories are planets, boards are stations that light up once they have topics, and a topic opens under a scene of its station, with posts typed out one at a time. List stays first, and the Hall remembers the last tab picked on each device. `?view=game` on a forum address opens Game; addresses without it work as before. Where Game cannot load, List shows instead. (#8090)
+
+### Changed
+- On the forum pages, List shows a thread at full width with all its text at once. The Main Hall is unchanged. (#8166)
+
 ## [2026-12-24]
 
 ### Added
