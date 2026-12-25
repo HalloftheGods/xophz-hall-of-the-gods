@@ -5,7 +5,7 @@ All notable changes to the `xophz-hall-of-the-gods` child theme are documented h
 ## [2026-12-24]
 
 ### Added
-- Works is a picture gallery of 13 works, with filters for Games, Apps, Platforms, and Tools & services. New on it: Chemical X, the YouMeOS Microverse, Do It For The XP, Undead of Night, 2141 and NookPhone. Links to one work (`/works?work=xp`) and the globe stay. My Compass no longer links to mycompass.net from here, because that address shows a "for sale" page. (#8158)
+- Works is a picture gallery of 13 works, with filters for Games, Apps, Platforms, and Tools & services. New on it: Chemical X, the YouMeOS Microverse, Do It For The XP, Undead of Night, 2141 and NookPhone. Links to one work (`/works?work=xp`) and the globe stay. My Compass links to mycompassconsulting.com instead of mycompass.net, which is not ours. (#8158)
 - "Featured work" on the Main Hall shows one work and leads to the gallery. (#8158)
 - Pacts (#8110): the Sprints page is now Pacts at `/pacts`. Write terms from a Handshake or Client project kit, invite people to seats, press and hold to seal, then hand in work, settle disputes, propose changes, close, or leave with a reason. "Needs you" lists what waits on you, and "Check the record" checks the history. Older Sprints keep working, and their lead can write them up. Needs an XP plugin with Pacts (26.12.24-459 or later).
 - Pixel-art icons beside the notes on every Forge step and the "How it works" steps on Pacts. (#8133)
